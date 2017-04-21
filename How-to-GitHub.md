@@ -35,7 +35,7 @@
 
 `[master ? +1 ~0 -0 !]`
 
-7. Type **git add .**
+7. Type **git add .** ( ! there is a "." at the end)
 8. Now the color changed to green - this means it can be commited to the Git repo
 9. Type **git status** to see what will be added
 10. Type **git commit -m 'your_msg_here_what_is_new'**
