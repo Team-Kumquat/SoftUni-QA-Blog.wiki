@@ -12,20 +12,7 @@
 
 C:\Downloads> cd 'C:\Users\Velizar Valkov\Documents'
 
-~\Documents> dir
-
-
-    Directory: C:\Users\Velizar Valkov\Documents
-
-
-Mode                LastWriteTime     Length Name
-----                -------------     ------ ----
-
-d----      21.4.2017 г.  12:30 ч.            **SoftUni-QA-Blog**
-
-
-~\Documents> git clone https://github.com/Team-Kumquat/SoftUni-Q
-A-Blog.git
+~\Documents> git clone https://github.com/Team-Kumquat/SoftUni-QA-Blog.git
 Cloning into 'SoftUni-QA-Blog'...
 remote: Counting objects: 112, done.
 remote: Compressing objects: 100% (84/84), done.
