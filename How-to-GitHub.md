@@ -10,7 +10,9 @@
 1. Open the **Git Shell** console that you installed from the previous steps.
 2. Use the **cd** console command to set a working directory for the repo:
 3. Type **cd** + 'Path_to_your_working_directory'
-C:\Downloads> cd 'C:\Users\Velizar Valkov\Documents'
+
+`C:\Downloads> cd 'C:\Users\Velizar Valkov\Documents'`
+
 4. Type **git clone https://github.com/Team-Kumquat/SoftUni-QA-Blog.git** 
 5. now the repo will download to the path you specified on step. 3
 6. Now type **git status**
