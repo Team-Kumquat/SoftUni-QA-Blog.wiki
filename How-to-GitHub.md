@@ -9,19 +9,12 @@
 
 1. Open the **Git Shell** console that you installed from the previous steps.
 2. Use the **cd** console command to set a working directory for the repo:
-
+3. Type **cd** + 'Path_to_your_working_directory'
 C:\Downloads> cd 'C:\Users\Velizar Valkov\Documents'
-
-~\Documents> git clone https://github.com/Team-Kumquat/SoftUni-QA-Blog.git
-Cloning into 'SoftUni-QA-Blog'...
-remote: Counting objects: 112, done.
-remote: Compressing objects: 100% (84/84), done.
-remote: Total 112 (delta 23), reused 107 (delta 22), pack-reused 0Receiving obje
-
-
-Resolving deltas: 100% (23/23), done.
-
-~\Documents\SoftUni-QA-Blog [master ?]> **git status**
-On branch master
-Your branch is up-to-date with 'origin/master'.
-nothing to commit, working tree clean
+4. Type **git clone https://github.com/Team-Kumquat/SoftUni-QA-Blog.git** 
+5. now the repo will download to the path you specified on step. 3
+6. Now type **git status**
+7. The expected result is:
+`On branch master`
+`Your branch is up-to-date with 'origin/master'.`
+`nothing to commit, working tree clean`
