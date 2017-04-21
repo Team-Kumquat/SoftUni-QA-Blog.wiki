@@ -18,3 +18,29 @@ C:\Downloads> cd 'C:\Users\Velizar Valkov\Documents'
 `On branch master`
 `Your branch is up-to-date with 'origin/master'.`
 `nothing to commit, working tree clean`
+
+**Part. 3** Make your first commit
+
+1. If you successfully clone the repo in your local environment along with the Blog Skeleton project you'll find a folder called TestCommit.
+2. Go to that folder and add something there
+3. Go back to the Git Shell (don't forget to **cd** to the path where you cloned the repo)
+4. The console line must look like "your_path_here [master ?]>"
+5. Type **git status**
+
+`Untracked files: (use "git add <file>..." to include in what will be committed)`
+
+6. You'll see here the new files that you added to your local repo folder.
+
+`[master ? +1 ~0 -0 !]`
+
+7. Type **git add .**
+8. Now the color changed to green - this means it can be commited to the Git repo
+9. Type **git status** to see what will be added
+10. Type **git commit -m 'your_msg_here_what_is_new'**
+
+`[master 5e874ab] My first commit`
+`1 file changed, 0 insertions(+), 0 deletions(-)`
+`create mode 100644 TestCommit/HelpMe.txt`
+
+11. Type **git push origin master**
+12. Go here to check your commit https://github.com/Team-Kumquat/SoftUni-QA-Blog/commits/master
